@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotter.ai - Trucking Automation</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="brand-logo" href="#home">
+                <div class="logo-container">
+                    <div class="dots">
+                        <div class="circle red-dot"></div>
+                        <div class="circle cyan-dot"></div>
+                        <div class="circle white-dot"></div>
+                    </div>
+                </div>
+                spotter
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav main-nav">
+                    <li class="nav-item">
+                        <a class="nav-link current" href="#home">
+                            <i class="fas fa-home"></i>
+                            Home
+                        </a>
+                    </li>
+                    
+                    <!-- Analytics Menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="analyticsDropdown" role="button" 
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-chart-line"></i>
+                            Analytics
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="analyticsDropdown">
+                            <li><a class="dropdown-item" href="#lens">
+                                <i class="fas fa-search"></i>
+                                Lens
+                            </a></li>
+                            <li><a class="dropdown-item" href="#insights">
+                                <i class="fas fa-lightbulb"></i>
+                                Insights
+                            </a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Operations Menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="operationsDropdown" role="button" 
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-cog"></i>
+                            Operations
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="operationsDropdown">
+                            <li><a class="dropdown-item" href="#tms">
+                                <i class="fas fa-truck"></i>
+                                TMS
+                            </a></li>
+                            <li><a class="dropdown-item" href="#sentinel">
+                                <i class="fas fa-shield-alt"></i>
+                                Sentinel
+                            </a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Tools Menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="toolsDropdown" role="button" 
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-tools"></i>
+                            Tools
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="toolsDropdown">
+                            <li><a class="dropdown-item" href="#extension">
+                                <i class="fas fa-puzzle-piece"></i>
+                                Extension
+                            </a></li>
+                            <li><a class="dropdown-item" href="#spotter-app">
+                                <i class="fas fa-mobile-alt"></i>
+                                Spotter App
+                            </a></li>
+                            <li><a class="dropdown-item" href="#loan-calculators">
+                                <i class="fas fa-calculator"></i>
+                                Loan Calculators
+                            </a></li>
+                        </ul>
+                    </li>
+                </ul>
+                
+                <button class="btn signup-btn">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="main-title slide-up">
+                Trucking <span class="highlight-text">Automation</span><br>
+                that works for you
+            </h1>
+            <p class="subtitle slide-up">
+                A fully autonomous truckload dispatcher helping owner operators and carriers scale their logistics business with intelligent automation and data-driven insights.
+            </p>
+            <div class="slide-up">
+                <button class="btn primary-btn">Get Started</button>
+                <button class="btn secondary-btn">Watch Demo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Content -->
+    <section class="features-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="feature-card slide-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="feature-title">AI-Powered Dispatch</h3>
+                        <p class="feature-desc">
+                            Intelligent load matching and route optimization powered by advanced machine learning algorithms.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card slide-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3 class="feature-title">Real-Time Analytics</h3>
+                        <p class="feature-desc">
+                            Get comprehensive insights into your operations with detailed analytics and performance metrics.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card slide-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="feature-title">Secure & Reliable</h3>
+                        <p class="feature-desc">
+                            Enterprise-grade security with 99.9% uptime guarantee for mission-critical operations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
